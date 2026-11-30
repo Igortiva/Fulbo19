@@ -1229,7 +1229,7 @@ function guardarJugador(){
       if(j){ Object.assign(j,{nombre,posicion:pos,attrs,nivel}); if(fotoData) j.foto=fotoData; }
       cancelarEdicion(); msg.innerHTML='<div class="alert alert-ok">✅ Jugador actualizado</div>';
     } else {
-      if(E.jugadores.length>=50){ msg.innerHTML='<div class="alert alert-err">Máximo 50 jugadores</div>'; return; }
+      if(E.jugadores.length>=150){ msg.innerHTML='<div class="alert alert-err">Máximo 150 jugadores</div>'; return; }
       const nuevo={id:Date.now(),nombre,posicion:pos,attrs,nivel};
       if(fotoData) nuevo.foto=fotoData;
       E.jugadores.push(nuevo);
